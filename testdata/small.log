@@ -1,0 +1,17 @@
+commit	9f1c2e7a4b5d6e7f8091a2b3c4d5e6f708192a3b	Bob Example	bob@example.com	2026-03-10T16:45:00+01:00	refactor: move the parser into its own package
+
+12	3	internal/{lexer.go => parse/lexer.go}
+4	0	README.md
+commit	7e6d5c4b3a291807f6e5d4c3b2a1908f7e6d5c4b	Alice Example	alice@example.com	2026-03-08T09:15:00-05:00	feat: add logo and fix lexer edge case
+
+-	-	docs/logo.png
+6	2	internal/lexer.go
+1	1	"docs/caf\303\251 notes.md"
+commit	5a4b3c2d1e0f9a8b7c6d5e4f3a2b1c0d9e8f7a6b	Alice Example	ALICE@example.com	2026-03-01T22:30:00+00:00	feat: first lexer
+
+120	0	internal/lexer.go
+30	0	README.md
+commit	3c2b1a0f9e8d7c6b5a4f3e2d1c0b9a8f7e6d5c4b	Carol Example	carol@example.com	2026-02-27T11:00:00+03:00	chore: initial commit
+
+8	0	go.mod
+commit	1b0a9f8e7d6c5b4a3f2e1d0c9b8a7f6e5d4c3b2a	Carol Example	carol@example.com	2026-02-26T10:00:00+03:00	docs: empty commit with tabs	in subject
