@@ -1,0 +1,948 @@
+commit	bed217f9400965fb74e15a3d68fd066b1e5989ba	Bob	bob@example.com	2026-11-27T11:18:01-05:00	test(web): dark theme
+
+10	6	web/src/styles.css
+commit	27366f45e3cf4be0d30ae1b62bcd5db2f095608d	Alice	alice@example.com	2026-11-27T10:03:23+02:00	chore(auth): expire idle sessions
+
+15	7	internal/auth/session.go
+12	2	internal/auth/token.go
+commit	f3cc0ffac043c8b026afd48214c4d2c70eeaa746	Erin	erin@example.com	2026-11-27T10:50:27+03:00	feat(notify): localize email subjects
+
+6	8	internal/notify/notify_test.go
+commit	17a2e9bf4a49c18b1ed72addd4efc84f4764f326	Bob	bob@example.com	2026-11-26T15:28:20-05:00	fix(web): bump frontend dependencies
+
+19	13	web/src/app.ts
+11	6	web/src/styles.css
+commit	3b483e82e9dda0c49a926fb261a45e6e0200997b	Bob	bob@example.com	2026-11-26T14:01:57-05:00	fix(web): dark theme
+
+11	30	web/src/components/Inbox.tsx
+2	11	web/src/styles.css
+commit	7bf08bd70a9ed4b19435e8bc037a989976cceed7	Alice	alice@example.com	2026-11-26T15:57:38+02:00	fix(auth): refresh tokens
+
+2	10	internal/auth/token.go
+commit	15bc94464d2b571eec2d8869bf3f16ecb1f65510	Alice	alice@example.com	2026-11-26T11:58:57+02:00	perf(web): inbox empty state
+
+19	19	README.md
+9	18	web/src/styles.css
+commit	4e733197d6787e7d242d2b49d5fba772725817cf	Alice	alice@example.com	2026-11-25T15:26:40+02:00	refactor(docs): explain retry policy
+
+5	4	README.md
+commit	5e14e462d47e9c083ffab25ae7c690f219829112	Alice	alice@example.com	2026-11-25T15:00:01+02:00	chore(docs): readme quick start
+
+7	6	docs/api.md
+2	22	docs/runbook.md
+commit	013652a7ebb1a0d7a8bf3b8ea624beb452905d3c	Alice	alice@example.com	2026-11-24T11:37:24+02:00	feat(queue): expose queue depth
+
+4	6	internal/queue/worker.go
+commit	3dd419feca847e0bc727afa7264ec85f5acd5e06	Alice	alice@example.com	2026-11-23T10:54:51+02:00	test(api): split the send handler
+
+12	11	README.md
+11	25	internal/api/handler.go
+9	6	internal/api/handler_test.go
+commit	c1fff7c4df09596ec208a425486d7c3ef7d7989b	Alice	alice@example.com	2026-11-22T10:25:46+02:00	refactor(auth): expire idle sessions
+
+8	3	internal/auth/token.go
+commit	d99a903dabf4957ef4e9ba711ecc5a21739c2043	Erin	erin@example.com	2026-11-21T17:57:34+03:00	fix(notify): attach unsubscribe headers
+
+17	29	internal/notify/sms.go
+commit	24017ba7d8a37a8a307b2fad3e9c48c3ccfa5e70	Carol	carol@example.com	2026-11-20T16:14:24+00:00	perf(store): index messages by recipient
+
+16	24	internal/store/migrations.go
+commit	782e2d1285f814f594971b03490db2db65ffe62d	Alice	alice@example.com	2026-11-20T15:27:07+02:00	perf(queue): dead-letter after five attempts
+
+16	4	internal/queue/queue_test.go
+12	11	internal/queue/worker.go
+commit	8854f2c7d3a48ffbead904d5a51b822f4822e65b	Erin	erin@example.com	2026-11-20T13:51:26+03:00	chore(notify): trim long sms bodies
+
+20	10	internal/notify/notify_test.go
+10	8	internal/notify/sms.go
+commit	d8e49397782fe4156663d91c23ea7c07adb0482c	Alice	alice@example.com	2026-11-19T09:36:21+02:00	refactor(queue): fix a double ack on timeout
+
+8	10	internal/queue/worker.go
+commit	e0b51a7cdd9ddb685ac9392a190823d61d365c70	Alice	alice@example.com	2026-11-18T16:16:28+02:00	fix(infra): helm values per environment
+
+17	6	deploy/helm/values.yaml
+commit	82d3de257be4d7d8c78008e580db58e26c7d6f5e	Alice	alice@example.com	2026-11-18T10:13:46+02:00	test(store): add the delivery table migration
+
+11	25	internal/store/migrations.go
+23	0	internal/store/postgres.go
+commit	9b702b583fb459fd985f975b39e7a16bcafcb1c2	Bob	bob@example.com	2026-11-17T21:17:15-05:00	perf(web): bump frontend dependencies
+
+20	26	web/src/styles.css
+commit	10ea35160f2bb1588548ac0a2a2caa5dc66e4f39	Bob	bob@example.com	2026-11-16T20:06:18-05:00	test(web): bump frontend dependencies
+
+4	21	web/src/components/Settings.tsx
+commit	0ae7e7db7b5259d0f50b6152a45520c11e869bf5	Bob	bob@example.com	2026-11-13T23:59:59-05:00	fix(auth): constant-time token compare
+
+54	14	internal/auth/session.go
+11	17	internal/auth/token.go
+commit	33559849e95a7eec86d2126bf709d6d78f3e173b	Bob	bob@example.com	2026-11-13T14:42:11-05:00	fix(core): load config from env
+
+7	61	config/default.yaml
+23	2	go.mod
+commit	1ba9d15058848831267c64e06734ef6a15a0fea4	Alice	alice@example.com	2026-11-13T21:36:48+02:00	feat(auth): constant-time token compare
+
+21	8	internal/auth/token.go
+commit	c4b1948fb79d5dbc267a9f640debcd8eb9625c92	Bob	bob@example.com	2026-11-12T19:43:14-05:00	test(web): virtualize the message list
+
+47	11	web/package.json
+62	14	web/src/styles.css
+commit	341b03234734f95131032e7fe82d1119b50d7931	Carol	carol@example.com	2026-11-11T09:20:09+00:00	refactor(infra): resource limits
+
+3	18	.github/workflows/ci.yml
+1	3	deploy/helm/values.yaml
+17	33	scripts/seed.sh
+commit	1c763523b6e40083040b302529035cc7107145d4	Carol	carol@example.com	2026-11-10T11:54:23+00:00	fix(api): validate channel names
+
+29	60	internal/api/handler.go
+commit	06a78c6c1d03c7889f8415f2388bb4695354d063	Bob	bob@example.com	2026-11-09T22:08:35-05:00	chore(api): validate channel names
+
+15	3	internal/api/errors.go
+20	6	internal/api/handler.go
+12	0	internal/api/handler_test.go
+commit	1273accf2698db4e98707d5e84dc1e85a35e4439	Bob	bob@example.com	2026-11-05T19:06:50-05:00	feat(web): dark theme
+
+89	8	web/src/api.ts
+commit	ee6fb6424c8724ba6f53dc67f85ab092e9ea4749	Bob	bob@example.com	2026-11-05T15:24:37-05:00	fix(queue): dead-letter after five attempts
+
+100	4	internal/queue/queue_test.go
+21	1	internal/queue/retry.go
+32	18	internal/queue/worker.go
+commit	6bd0a4d961b0019220b61b8b476290bdc4a8249b	Carol	carol@example.com	2026-11-04T10:53:08+00:00	refactor(store): index messages by recipient
+
+43	0	internal/store/migrations.go
+25	27	internal/store/postgres.go
+commit	8586e9d5de035b51a89120870f6177bf23977213	Erin	erin@example.com	2026-11-04T09:09:50+03:00	feat(store): cache templates for a minute
+
+170	0	internal/store/postgres.go
+commit	13255838e07201ce05f852b429a5af613612e357	Bob	bob@example.com	2026-11-03T20:02:28-05:00	fix(web): timeline filters
+
+14	1	web/src/styles.css
+commit	f441edefa789583cf8a84f3200d4d4465723136c	Carol	carol@example.com	2026-11-03T14:06:44+00:00	refactor(queue): fix a double ack on timeout
+
+45	8	internal/queue/queue_test.go
+commit	8a9bac40ef17a3cdd4da375fc2faaed5a3610af4	Erin	erin@example.com	2026-11-03T10:31:56+03:00	feat(notify): render templates with fallbacks
+
+10	9	internal/notify/push.go
+commit	d4f401519107ce2f8e8f194c0c54ba0b348c2a83	Bob	bob@example.com	2026-11-02T15:39:14-05:00	perf(web): inbox empty state
+
+57	6	web/src/api.ts
+49	28	web/src/app.ts
+4	1	web/src/components/Inbox.tsx
+commit	48087e7ab97b86a87455d933723af2a2fff0acdd	Alice	alice@example.com	2026-10-30T14:32:57+02:00	test(api): rate-limit the send endpoint
+
+71	2	internal/api/handler.go
+commit	9888a1bea04adabc5ff99dc93fc289713f830cbf	Alice	alice@example.com	2026-10-29T14:26:53+02:00	chore(queue): back off retries exponentially
+
+20	2	internal/queue/retry.go
+10	1	internal/queue/worker.go
+commit	9046c5e94a8591d9947a722d5f4be4d8562704b6	Bob	bob@example.com	2026-10-27T16:12:50-05:00	fix(auth): expire idle sessions
+
+12	8	internal/auth/token.go
+commit	5c9ed02ae6c283923952ea2d13371406ec072c13	Alice	alice@example.com	2026-10-27T10:06:50+02:00	refactor(core): load config from env
+
+113	9	cmd/relay/main.go
+34	2	config/default.yaml
+58	20	go.mod
+commit	b2fbdb3925e5e30f5cb9bfae4207352881984287	Erin	erin@example.com	2026-10-26T17:26:58+03:00	chore(notify): attach unsubscribe headers
+
+8	29	README.md
+11	5	internal/notify/notify_test.go
+7	10	internal/notify/push.go
+commit	92e9d02420e61419343588015dbcb94e2790bc19	Bob	bob@example.com	2026-10-23T16:34:08-05:00	perf(queue): batch acknowledgements
+
+28	5	internal/queue/queue_test.go
+2	2	internal/queue/retry.go
+3	9	internal/queue/worker.go
+commit	c2850380a5e822170a3c02cead5b959253bc0b22	Alice	alice@example.com	2026-10-23T15:02:28+02:00	fix(queue): batch acknowledgements
+
+30	8	internal/queue/worker.go
+commit	1620a5c2d0a03a06f420137deac16a03f4b05319	Bob	bob@example.com	2026-10-22T13:03:31-05:00	fix(infra): readiness probe
+
+38	9	deploy/helm/values.yaml
+commit	71faf9afd156192b516965785711c2569117a771	Alice	alice@example.com	2026-10-22T18:15:13+02:00	refactor(api): add request ids to error responses
+
+16	11	internal/api/handler.go
+11	22	internal/api/handler_test.go
+commit	767fb2f41a34574882b8650ab0cfa0cdb473ccc9	Erin	erin@example.com	2026-10-21T19:22:04+03:00	feat(notify): render templates with fallbacks
+
+11	2	internal/notify/template.go
+commit	24895814b86c97a621e5be2cba1c2da95dc68df0	Alice	alice@example.com	2026-10-21T15:54:42+02:00	fix(api): stream delivery status
+
+24	0	internal/api/handler_test.go
+commit	15169db717991a87734f91063a817dea6e45b392	Erin	erin@example.com	2026-10-21T10:26:47+03:00	chore(core): bump go version
+
+27	18	go.mod
+commit	c48a20bdf4584507100d09d07b590f753191a88a	Alice	alice@example.com	2026-10-20T18:53:50+02:00	perf(queue): jitter the retry delay
+
+10	30	internal/queue/queue.go
+commit	febc967c800a618c222c5a9573c913ea0cf651d8	Alice	alice@example.com	2026-10-20T12:16:34+02:00	feat(docs): runbook for stuck queues
+
+16	3	docs/api.md
+commit	23abaa49ef24a60a61a85648ae943da7bd4b1a42	Bob	bob@example.com	2026-10-19T15:50:01-05:00	chore(web): settings form validation
+
+15	4	web/src/components/Inbox.tsx
+10	5	web/src/components/Settings.tsx
+commit	cd7280522a0c9b4a3bf8b7e6ecf9d72876b705a2	Carol	carol@example.com	2026-10-16T10:54:42+00:00	feat(web): bump frontend dependencies
+
+11	38	web/src/styles.css
+commit	31901ea95255e3839bde41699198c6504233b077	Bob	bob@example.com	2026-10-15T13:21:29-05:00	refactor(web): inbox empty state
+
+28	7	web/index.html
+8	1	web/src/app.ts
+commit	ba958e5e2af5829b9ff5e5febb4f71242c5bce64	Carol	carol@example.com	2026-10-14T10:37:32+00:00	perf(docs): document the send api
+
+7	10	docs/api.md
+11	16	docs/runbook.md
+commit	710a40f83b732363ef595b5188a3f65c1ae142d5	Alice	alice@example.com	2026-10-14T10:22:48+02:00	perf(api): rate-limit the send endpoint
+
+2	29	internal/api/handler_test.go
+12	25	internal/api/router.go
+commit	09ef53165fca3d320fb53ae6d9be59e345c33c5e	Bob	bob@example.com	2026-10-13T17:56:59-05:00	chore(web): bump frontend dependencies
+
+76	0	web/index.html
+24	4	web/src/components/Inbox.tsx
+commit	66d2e263b882bc1d45fa8b9428f332b71df2698d	Alice	alice@example.com	2026-10-13T15:23:36+02:00	chore(auth): rotate signing keys
+
+3	7	internal/auth/session.go
+48	4	internal/auth/token.go
+commit	b1e124eef5e4e3e51a719f65ee3984789d5a3ec4	Alice	alice@example.com	2026-10-13T14:30:56+02:00	feat(api): paginate the message list
+
+20	2	README.md
+3	0	internal/api/errors.go
+2	36	internal/api/handler.go
+16	1	internal/api/middleware.go
+commit	cac4c4509c1065856008639e6263f354e28b26ad	Bob	bob@example.com	2026-10-12T14:37:05-05:00	test(web): settings form validation
+
+12	12	web/src/styles.css
+commit	f9a50f14cc4c7fed3fd41deeb42d27cc1486cf89	Erin	erin@example.com	2026-10-12T15:00:28+03:00	perf(core): graceful shutdown
+
+16	2	cmd/relay/flags.go
+3	3	config/default.yaml
+commit	8458433b1ef6265b4c7b8735a5802d4b253668fc	Erin	erin@example.com	2026-10-12T11:37:59+03:00	refactor(core): structured logging
+
+100	4	cmd/relay/main.go
+5	29	config/default.yaml
+commit	8939220097a685526c2db63c26593843276ce1e7	Bob	bob@example.com	2026-10-09T21:45:41-05:00	test(api): validate channel names
+
+8	12	internal/api/handler.go
+commit	842249aca0ba048557d0f13f54be2988e7ba75ac	Erin	erin@example.com	2026-10-08T12:29:18+03:00	refactor(infra): readiness probe
+
+4	13	Makefile
+8	77	README.md
+commit	ae52eda07dfa99cac22e233d523c45eed0d99251	Alice	alice@example.com	2026-10-08T10:39:57+02:00	fix(core): graceful shutdown
+
+8	17	cmd/relay/main.go
+commit	b23410b78fbae26f5c3e9b9a0c88e808a2db24c6	Carol	carol@example.com	2026-10-06T14:50:27+00:00	chore(infra): helm values per environment
+
+9	12	README.md
+25	9	deploy/helm/values.yaml
+34	8	scripts/seed.sh
+commit	d1ff285295d1835607537c3aa6a20015f96a2c68	Erin	erin@example.com	2026-10-06T13:20:46+03:00	chore(core): structured logging
+
+19	2	config/default.yaml
+commit	0b1e71acedfe4086fce835d9e3f8aed2f41fa85c	Erin	erin@example.com	2026-10-06T09:52:02+03:00	chore(auth): expire idle sessions
+
+15	9	internal/auth/session.go
+commit	04b7a5a29d8686eb0d0fe02575fd03a941485c1c	Carol	carol@example.com	2026-10-05T10:54:07+00:00	fix(store): close rows on early return
+
+67	7	internal/store/postgres.go
+commit	1c7f0e39b7a9bdebda1ecdff870a0be77cccb237	Carol	carol@example.com	2026-10-05T10:40:00+00:00	refactor(store): rename db.go to postgres.go
+
+3	2	internal/store/{db.go => postgres.go}
+commit	9923a8cdc8ead2cdaf54317cbb4b5a152088a014	Carol	carol@example.com	2026-10-05T10:27:00+00:00	test(infra): helm values per environment
+
+5	11	.github/workflows/ci.yml
+37	14	deploy/helm/deployment.yaml
+commit	8625a7af53a898459c45e5c711e8281ac4bed520	Bob	bob@example.com	2026-10-02T10:00:29-05:00	feat(web): timeline filters
+
+19	21	web/src/components/Inbox.tsx
+commit	43f35b14300332e6619b1a58b3b295e016ce46c5	Alice	alice@example.com	2026-10-02T15:06:51+02:00	chore(api): handle an empty request body
+
+6	2	internal/api/handler.go
+commit	5418e317c9c4e2ba915b372e94cbf9794e814261	Erin	erin@example.com	2026-10-02T12:42:20+03:00	perf(notify): add a push provider
+
+6	1	internal/notify/sms.go
+commit	87b7a9eb65d1945670e4525e3449aa81dc7cfb1d	Bob	bob@example.com	2026-09-30T22:35:43-05:00	refactor(core): bump go version
+
+4	12	cmd/relay/main.go
+28	3	config/default.yaml
+commit	102015baece2915437e707d08bf97d07fd452030	Erin	erin@example.com	2026-09-29T14:21:24+03:00	perf(api): handle an empty request body
+
+54	22	internal/api/errors.go
+6	3	internal/api/handler.go
+9	30	internal/api/middleware.go
+commit	ce8a6635363ed7c9cd32bab9624cea27dd36446f	Erin	erin@example.com	2026-09-28T16:26:54+03:00	feat(api): paginate the message list
+
+23	11	internal/api/handler.go
+commit	9bc1ea26920c210a2334274cfb26d47d05792e12	Alice	alice@example.com	2026-09-28T14:11:13+02:00	fix(store): close rows on early return
+
+34	2	internal/store/db.go
+25	14	internal/store/migrations.go
+commit	8c496b775a49226ec2758b13d1abe35839734ebd	Alice	alice@example.com	2026-09-28T12:04:25+02:00	fix(api): split the send handler
+
+20	15	internal/api/handler.go
+commit	2e5785bd02b6df7ee84f1d50c739329964e35fb6	Bob	bob@example.com	2026-09-26T15:00:52-05:00	perf(web): settings form validation
+
+4	20	web/src/components/Settings.tsx
+9	1	web/src/styles.css
+commit	31a6f54483306a4db75b0ebb20f4587f518ae187	Alice	alice@example.com	2026-09-25T16:44:25+02:00	perf(api): split the send handler
+
+61	18	internal/api/handler.go
+commit	71ff50f2a69514cfae15801b6d737568c616d92f	Bob	bob@example.com	2026-09-24T14:44:53-05:00	test(web): keyboard shortcuts in the inbox
+
+26	14	web/src/app.ts
+commit	b91f82607091c335619923e0a28da8b79fb7265d	Alice	alice@example.com	2026-09-24T16:26:41+02:00	chore(api): rate-limit the send endpoint
+
+10	10	internal/api/handler_test.go
+commit	1cd5660b20995493fb897a175fc79831710d9be1	Carol	carol@example.com	2026-09-24T10:17:19+00:00	test(store): add the delivery table migration
+
+8	31	internal/store/cache.go
+commit	ab9d7d7241d899e5deb345cb6b1a724ba857ea78	Erin	erin@example.com	2026-09-24T12:42:43+03:00	fix(notify): render templates with fallbacks
+
+12	8	internal/notify/push.go
+commit	de835f7ced6b33cac8045b1f41e9ff1ca271b522	Carol	carol@example.com	2026-09-24T09:35:31+00:00	chore(infra): pin the base image
+
+9	11	deploy/helm/deployment.yaml
+6	9	deploy/helm/values.yaml
+commit	1ea744049629130a18d45ce42652fb5e2028f697	Bob	bob@example.com	2026-09-22T23:41:45-05:00	fix(web): bump frontend dependencies
+
+17	9	web/src/components/Inbox.tsx
+commit	dfd108b5aaab70943e4748c626d58171fc409cfe	Erin	erin@example.com	2026-09-22T14:52:23+03:00	refactor(notify): localize email subjects
+
+4	6	internal/notify/push.go
+commit	bd68e29fdf4b3f2f91e04bdc3c601333cb4acf63	Erin	erin@example.com	2026-09-22T14:01:15+03:00	chore(notify): trim long sms bodies
+
+20	27	internal/notify/email.go
+commit	51c5cfe798438be6c3fa8fcaa688da4238cc02e0	Carol	carol@example.com	2026-09-22T09:07:25+00:00	feat(web): virtualize the message list
+
+20	9	web/src/app.ts
+13	3	web/src/components/Inbox.tsx
+30	24	web/src/components/Settings.tsx
+commit	5c7d8456a984e97a3ed4560ea068d00c0770364f	Bob	bob@example.com	2026-09-22T00:18:18-05:00	test(web): keyboard shortcuts in the inbox
+
+17	40	web/package.json
+commit	d7aa838bbd269368bb705f1b6ea5cfbd1ba1a4ea	Bob	bob@example.com	2026-09-21T13:56:06-05:00	fix(queue): dead-letter after five attempts
+
+3	0	internal/queue/queue.go
+42	16	internal/queue/queue_test.go
+commit	21a5d7a400f8e67dc6159933aa1e4215e5dfa0fe	Erin	erin@example.com	2026-09-21T19:09:21+03:00	fix(notify): render templates with fallbacks
+
+11	34	README.md
+1	6	internal/notify/email.go
+commit	d3a66967937150652a9763042165a1148298167e	Alice	alice@example.com	2026-09-21T16:31:25+02:00	feat(queue): dead-letter after five attempts
+
+51	22	internal/queue/retry.go
+commit	f22239a902f9715188352246f50ecdfe05c12e15	Erin	erin@example.com	2026-09-21T16:46:59+03:00	refactor(api): reject oversized payloads
+
+21	12	internal/api/middleware.go
+commit	e73783e79b8a47d5f99cd83569c5fcff6ee7d79b	Carol	carol@example.com	2026-09-21T11:17:26+00:00	perf(infra): resource limits
+
+7	0	Dockerfile
+4	15	scripts/seed.sh
+commit	f98eb986033d88e237be116b77c1872b71bdbc5a	Erin	erin@example.com	2026-09-21T12:19:45+03:00	refactor(notify): send sms through the gateway
+
+22	7	internal/notify/push.go
+commit	db811a7dd58afc34bb83599335b6fa616cc3e37b	Bob	bob@example.com	2026-09-20T22:49:59-05:00	test(web): dark theme
+
+5	20	web/src/components/Settings.tsx
+29	8	web/src/styles.css
+commit	cdc4180ade635381bceffd0565382bf10f31cde6	Alice	alice@example.com	2026-09-18T14:23:45+02:00	fix(queue): jitter the retry delay
+
+24	21	internal/queue/queue.go
+7	0	internal/queue/queue_test.go
+1	4	internal/queue/worker.go
+commit	7db868330b11adb5502b77c55f89b2512f311b59	Erin	erin@example.com	2026-09-18T15:20:50+03:00	refactor(notify): localize email subjects
+
+4	1	internal/notify/notify_test.go
+5	5	internal/notify/push.go
+commit	3a55293c552ff6b5694c582f586bf604cd97e839	Erin	erin@example.com	2026-09-17T18:41:05+03:00	refactor(api): validate channel names
+
+20	7	internal/api/handler_test.go
+5	0	internal/api/router.go
+commit	4c20ebc5d0b5256688791ee4f7bda54c988a4ac3	Alice	alice@example.com	2026-09-16T17:30:53+02:00	chore(docs): runbook for stuck queues
+
+2	3	README.md
+21	7	docs/api.md
+17	6	docs/runbook.md
+commit	ef0794adf6d294afe0923902e2328d68f771e934	Alice	alice@example.com	2026-09-16T16:20:29+02:00	feat(docs): runbook for stuck queues
+
+44	6	README.md
+47	9	docs/api.md
+commit	378d81bae260fa469630decc1b947a977b1cb931	Alice	alice@example.com	2026-09-16T14:52:10+02:00	perf(auth): refresh tokens
+
+11	16	internal/auth/session.go
+23	2	internal/auth/token.go
+commit	617de3eca3fee14463fe5384cfb1ee32bea4c12c	Erin	erin@example.com	2026-09-16T14:33:45+03:00	chore(web): keyboard shortcuts in the inbox
+
+24	8	web/index.html
+commit	31057714f106a7ad1658a5af7985608d54901297	Carol	carol@example.com	2026-09-16T10:49:28+00:00	test(notify): add a push provider
+
+1	9	internal/notify/template.go
+commit	8ab903a542b2e7b0cd2869fe4d43ece58e4b59c5	Alice	alice@example.com	2026-09-16T11:53:06+02:00	feat(queue): batch acknowledgements
+
+8	3	internal/queue/worker.go
+commit	0630798796f5f74ca64d8cbd19ea6ca884ae83db	Bob	bob@example.com	2026-09-15T14:15:43-05:00	test(web): settings form validation
+
+17	84	web/src/app.ts
+commit	9822c96ff5c2f2c9ad26fed922a8eecc79e597f2	Carol	carol@example.com	2026-09-15T14:38:23+00:00	chore(web): inbox empty state
+
+8	6	README.md
+6	5	web/src/app.ts
+commit	55aecd3667a811f77ad50aeecd29b807fec56e10	Alice	alice@example.com	2026-09-14T11:25:58+02:00	test(auth): refresh tokens
+
+33	19	internal/auth/session.go
+commit	9bb6d1a6026437052130ee8cb71c09588f23dab2	Erin	erin@example.com	2026-09-14T09:39:57+03:00	fix(notify): render templates with fallbacks
+
+14	5	internal/notify/email.go
+commit	5aa2b4aebf196de857f30a09f64ece3f98db4d22	Erin	erin@example.com	2026-09-13T16:50:52+03:00	feat(api): split the send handler
+
+11	6	internal/api/handler.go
+commit	423d2b49edb99427ea11708a168d9abcb805628a	Alice	alice@example.com	2026-09-11T15:28:47+02:00	refactor(api): paginate the message list
+
+19	12	internal/api/handler_test.go
+commit	264c68d2410932a6647a9374b0ffd2c2c0101175	Carol	carol@example.com	2026-09-11T09:48:29+00:00	fix(infra): seed script for local data
+
+25	10	Dockerfile
+2	5	deploy/helm/deployment.yaml
+commit	552674a6c1dbc66ab51643da03a9a0ec201ec666	Erin	erin@example.com	2026-09-11T09:29:19+03:00	perf(core): structured logging
+
+9	3	cmd/relay/flags.go
+6	0	cmd/relay/main.go
+commit	d13c3d17ca256894b2a7dcf06c94e7a77c337ded	Erin	erin@example.com	2026-09-10T15:30:51+03:00	fix(notify): trim long sms bodies
+
+32	5	internal/notify/email.go
+commit	e98cb42b718c1c5ff0bdfca0128efd820481dfaa	Erin	erin@example.com	2026-09-10T14:28:25+03:00	feat(notify): localize email subjects
+
+5	7	internal/notify/email.go
+commit	28a5cf384f50923468ac0cd9eb2ac8a40791b9cb	Bob	bob@example.com	2026-09-09T20:27:56-05:00	refactor(web): settings form validation
+
+2	1	web/src/components/Settings.tsx
+commit	4e33490aecb6f8d5b36d0fa21e94ed930cab886c	Alice	alice@example.com	2026-09-09T14:08:31+02:00	fix(queue): fix a double ack on timeout
+
+37	4	internal/queue/retry.go
+26	1	internal/queue/worker.go
+commit	00733098c2e1d0ffb2ab779c467fa8a655d1f19b	Alice	alice@example.com	2026-09-09T12:04:40+02:00	refactor(api): paginate the message list
+
+27	6	internal/api/handler.go
+9	11	internal/api/router.go
+commit	d60960cc1f476b10548873c55ff9f44516ca4dcf	Erin	erin@example.com	2026-09-09T12:32:40+03:00	refactor(store): index messages by recipient
+
+9	0	internal/store/cache.go
+commit	0e587dfcb5ff12edda5656da4af7602914a12602	Carol	carol@example.com	2026-09-09T09:27:46+00:00	perf(infra): readiness probe
+
+34	4	deploy/helm/values.yaml
+commit	d9b0bca63d5d22a087aef392ddf2e4421a6d4518	Erin	erin@example.com	2026-09-08T13:42:13+03:00	feat(queue): jitter the retry delay
+
+25	1	internal/queue/worker.go
+commit	0bc7ca0a69a868959faf087fc6c9684c54731f24	Alice	alice@example.com	2026-09-08T10:54:56+02:00	refactor(api): split the send handler
+
+40	15	internal/api/handler.go
+commit	e7c6f73478f28cec365481a845811ce2440db67a	Carol	carol@example.com	2026-09-08T08:13:06+00:00	feat(infra): readiness probe
+
+175	0	deploy/helm/deployment.yaml
+commit	54345274e29328724f7616725f2b8d59f9a5af35	Bob	bob@example.com	2026-09-07T17:09:26-05:00	fix(web): timeline filters
+
+4	42	web/src/components/Inbox.tsx
+commit	67b827532e385fbd433bb62ccc80082c8862129d	Bob	bob@example.com	2026-09-04T20:57:19-05:00	perf(web): keyboard shortcuts in the inbox
+
+6	11	README.md
+12	1	web/index.html
+25	12	web/package.json
+3	16	web/src/styles.css
+commit	b1b5d87343462058865ff6c42f145ab34990e580	Erin	erin@example.com	2026-09-04T13:06:26+03:00	refactor(web): virtualize the message list
+
+47	6	web/src/app.ts
+35	9	web/src/styles.css
+commit	2758ef03b70ce106bb49373baaf4132e6c0705f7	Bob	bob@example.com	2026-09-03T23:54:54-05:00	feat(web): keyboard shortcuts in the inbox
+
+-	-	web/public/logo.png
+commit	16043361ff4f11b7ece6e398ff4d02ca383e959d	Bob	bob@example.com	2026-09-03T20:06:31-05:00	perf(web): dark theme
+
+5	18	web/src/api.ts
+commit	4cd900ea79eec0f354c0e0d1405f9fac418a13a4	Carol	carol@example.com	2026-09-03T08:59:18+00:00	fix(store): cache templates for a minute
+
+25	4	internal/store/cache.go
+35	1	internal/store/db.go
+commit	b0ba06196f8fb96473ea2ebeb73c20a95b67e15d	Bob	bob@example.com	2026-09-02T19:43:25-05:00	feat(web): keyboard shortcuts in the inbox
+
+4	26	web/src/components/Inbox.tsx
+2	4	web/src/styles.css
+commit	a6b480b6c7d3f6d1a3e48f64ff77dea09d3a78c0	Alice	alice@example.com	2026-09-02T10:18:16+02:00	fix(docs): runbook for stuck queues
+
+4	3	README.md
+7	1	docs/api.md
+7	2	docs/runbook.md
+commit	7ae8195266325f8577c65052b82ce83a81ff5f83	Alice	alice@example.com	2026-09-01T18:11:30+02:00	chore(api): return 422 for invalid recipients
+
+8	14	internal/api/handler.go
+commit	7ea896a29b650a17d43dcadcab78b9c636841944	Dave	dave@example.com	2026-09-01T17:20:55+05:30	fix(billing): monthly invoice run
+
+5	13	internal/billing/billing_test.go
+1	13	internal/billing/currency.go
+2	19	internal/billing/tax.go
+commit	501cd4a878cff5f47b5d1b330bab4830c407377e	Erin	erin@example.com	2026-08-31T13:37:37+03:00	fix(api): split the send handler
+
+15	1	internal/api/handler.go
+10	15	internal/api/handler_test.go
+70	9	internal/api/router.go
+commit	35bba276d61e059418918678dc6fb8552fedfa60	Bob	bob@example.com	2026-08-28T22:30:53-05:00	perf(docs): document the send api
+
+1	10	README.md
+120	0	docs/runbook.md
+commit	840f958c291abdfdbd34c3c2af738670a2bf411c	Alice	alice@example.com	2026-08-28T15:54:09+02:00	perf(store): retry serialization failures
+
+2	16	internal/store/cache.go
+commit	9fe0f0a96006914e3a4d821fdc6c2e851672f717	Dave	dave@example.com	2026-08-28T14:13:17+05:30	feat(billing): round invoice totals per line
+
+2	1	internal/billing/tax.go
+commit	4f065f41eed57852b5fad914974a52f3a9738423	Erin	erin@example.com	2026-08-27T16:57:40+03:00	chore(notify): attach unsubscribe headers
+
+24	2	internal/notify/email.go
+168	0	internal/notify/sms.go
+92	0	internal/notify/template.go
+commit	ab7c07f4ea4bff9ccb1089abff773c51e81c51aa	Alice	alice@example.com	2026-08-27T11:27:30+02:00	refactor(store): add the delivery table migration
+
+24	12	internal/store/store_test.go
+commit	b81cc13a37196c5444cbb6c38ae4fe0c44b7fb9e	Erin	erin@example.com	2026-08-26T11:02:51+03:00	test(api): validate channel names
+
+4	49	internal/api/handler.go
+12	12	internal/api/handler_test.go
+commit	eb3c8e6932206715b0a626e3b295a07014d4fcd9	Dave	dave@example.com	2026-08-25T20:56:17+05:30	fix(billing): round invoice totals per line
+
+12	7	internal/billing/billing_test.go
+25	54	internal/billing/invoice.go
+22	3	internal/billing/tax.go
+commit	a564f5406f8345657867dcd584fde6845842f9d1	Alice	alice@example.com	2026-08-25T14:05:06+02:00	test(web): dark theme
+
+48	5	web/src/components/Inbox.tsx
+commit	9e780cda0dab98f232a1aadf50fbeac804a3040b	Alice	alice@example.com	2026-08-24T17:56:37+02:00	fix(core): structured logging
+
+11	5	go.mod
+commit	aa2773d463f574437b5c5aa31e0dc522c8631a3f	Alice	alice@example.com	2026-08-21T12:24:43+02:00	perf(api): split the send handler
+
+2	0	internal/api/handler_test.go
+commit	348cc066037e13f7d48ae3c11cc58f0d25a98436	Bob	bob@example.com	2026-08-19T13:59:45-05:00	fix(web): loading skeletons
+
+32	51	web/src/components/Settings.tsx
+commit	7a1be984c49d280564eca2c66410b917c6ba240f	Bob	bob@example.com	2026-08-18T11:22:14-05:00	test(web): settings form validation
+
+3	3	web/package.json
+16	2	web/src/app.ts
+commit	3766b5b21a31b25bdcbe483142472bfa41a7d88f	Bob	bob@example.com	2026-08-17T20:09:36-05:00	feat(api): tidy handler error paths
+
+34	22	internal/api/handler.go
+24	13	internal/api/handler_test.go
+14	77	internal/api/router.go
+commit	be61b2ea6097be68e50716b7073ea528e4e8af8a	Bob	bob@example.com	2026-08-11T13:32:57-05:00	refactor(web): loading skeletons
+
+13	30	web/index.html
+151	0	web/package.json
+7	29	web/src/api.ts
+commit	9a62486a56e80d44751e45d7b92b47c4aaca60b6	Alice	alice@example.com	2026-08-10T16:45:18+02:00	test(notify): attach unsubscribe headers
+
+4	0	internal/notify/email.go
+commit	107288486db34c5b01dc4b9075875e608d0785f9	Alice	alice@example.com	2026-08-10T14:15:01+02:00	test(api): rate-limit the send endpoint
+
+8	1	internal/api/handler.go
+11	4	internal/api/handler_test.go
+15	19	internal/api/middleware.go
+commit	c5d04109dfbf81dd7b9cbb94389ae5d7b45f87a3	Alice	alice@example.com	2026-08-07T18:44:59+02:00	feat(queue): cap in-flight jobs per worker
+
+4	3	internal/queue/worker.go
+commit	1eac3f2f0681034a6ce3dfada702fb938c1a28b2	Carol	carol@example.com	2026-08-07T08:54:31+00:00	refactor(infra): parallel test job
+
+38	1	README.md
+24	3	scripts/seed.sh
+commit	d4bcd6df687ce18a9c72bd599496e0b78bc99848	Dave	dave@example.com	2026-08-06T15:33:33+05:30	feat(billing): fix tax on discounted lines
+
+14	9	internal/billing/billing_test.go
+commit	70e43e830cca28bc89619cf23eb78040fdd049fb	Alice	alice@example.com	2026-08-05T14:24:20+02:00	feat(core): configurable listen address
+
+1	2	cmd/relay/flags.go
+commit	997dfb9161b9ade2481cb42c0dd5c63630de6a15	Dave	dave@example.com	2026-08-04T17:45:59+05:30	perf(billing): credit notes for refunds
+
+3	5	internal/billing/invoice.go
+commit	dd8874da047fb045de25b3d5fc1c49a52d8851d1	Carol	carol@example.com	2026-08-04T08:04:45+00:00	refactor(store): retry serialization failures
+
+36	13	internal/store/cache.go
+commit	003237884499b815e368f517e4076ef13ffe08d5	Alice	alice@example.com	2026-08-03T21:33:46+02:00	perf(queue): dead-letter after five attempts
+
+33	11	internal/queue/queue_test.go
+5	8	internal/queue/worker.go
+commit	59886a0f627b1947493fdfb670f507d3e63288d2	Carol	carol@example.com	2026-08-03T14:22:24+00:00	fix(queue): dead-letter after five attempts
+
+24	10	internal/queue/queue.go
+9	22	internal/queue/retry.go
+18	0	internal/queue/worker.go
+commit	82a1778185468adcd3297a685d6d3e68cd86cf96	Bob	bob@example.com	2026-07-31T10:16:31-05:00	perf(web): bump frontend dependencies
+
+73	8	web/src/components/Timeline.tsx
+commit	5bb80191426445fd8455b34afec9d9332b0e6fb2	Bob	bob@example.com	2026-07-30T17:14:31-05:00	feat(web): bump frontend dependencies
+
+3	4	web/src/api.ts
+22	0	web/src/components/Inbox.tsx
+commit	7dbb941e77dc859072ede8a9533206f9bebcd5c1	Dave	dave@example.com	2026-07-30T17:06:25+05:30	chore(billing): monthly invoice run
+
+11	30	internal/billing/billing_test.go
+commit	a7e7822480e44b380bde0bf2f8f55f39e7743f40	Alice	alice@example.com	2026-07-30T11:34:15+02:00	feat(auth): refresh tokens
+
+4	7	internal/auth/token.go
+commit	f48c1fb1db38ace78f301cee89e4a87ccadfdf80	Alice	alice@example.com	2026-07-29T17:01:54+02:00	fix(api): reject oversized payloads
+
+15	12	internal/api/middleware.go
+commit	b8d895a46f8fcecd011c4959ee5af95ac3c32928	Carol	carol@example.com	2026-07-28T13:10:14+00:00	perf(infra): parallel test job
+
+12	3	Dockerfile
+commit	7b6f0547b6f94f15684f8c90ef9cade8b8d9e492	Alice	alice@example.com	2026-07-28T11:41:06+02:00	fix(notify): localize email subjects
+
+9	11	internal/notify/email.go
+52	0	internal/notify/notify_test.go
+commit	c026f587e651e90e5e2273f721e7046e0d545b7f	Bob	bob@example.com	2026-07-27T17:03:05-05:00	feat(queue): jitter the retry delay
+
+22	9	internal/queue/queue.go
+18	4	internal/queue/worker.go
+commit	fcdc3f6ec365d17a742baa25847b9b2ec2d3a25f	Bob	bob@example.com	2026-07-27T10:56:29-05:00	fix(web): virtualize the message list
+
+10	2	web/index.html
+6	18	web/src/app.ts
+commit	ed74bc3ec05576608962bd24979356b04fa519a4	Alice	alice@example.com	2026-07-24T14:56:49+02:00	refactor(auth): rotate signing keys
+
+15	4	internal/auth/token.go
+commit	3c17691d816395adcebf4fd5ba9e7e7649dbf951	Bob	bob@example.com	2026-07-23T13:11:12-05:00	fix(web): dark theme
+
+22	14	web/src/components/Inbox.tsx
+commit	686c808d0c32e7381b4310a6b618301bf8f8058a	Carol	carol@example.com	2026-07-23T16:02:39+00:00	fix(store): retry serialization failures
+
+37	6	internal/store/store_test.go
+commit	ebfbfe0100d4aad49584b414ef780843af42a054	Carol	carol@example.com	2026-07-23T10:46:20+00:00	chore(infra): resource limits
+
+7	1	deploy/helm/values.yaml
+commit	99059beb94cb85bb965df7e6a5bbf22d7fd71ac4	Dave	dave@example.com	2026-07-22T16:52:40+05:30	fix(billing): fix tax on discounted lines
+
+30	30	internal/billing/tax.go
+commit	0a03580b61ad1bcdf2dc180850467e106678a515	Alice	alice@example.com	2026-07-22T10:49:57+02:00	fix(core): configurable listen address
+
+7	11	config/default.yaml
+commit	c4c07030506c4c8691f9a7f8c867ca23e8eb9b3e	Alice	alice@example.com	2026-07-22T10:08:36+02:00	perf(api): validate channel names
+
+9	16	internal/api/router.go
+commit	27864a3efd1d48a7e13bb6574a36b793567f62ac	Carol	carol@example.com	2026-07-21T13:48:30+00:00	fix(infra): readiness probe
+
+6	1	deploy/helm/values.yaml
+commit	8188f41f0b95f9dbe725060e8fb4714461073122	Alice	alice@example.com	2026-07-21T15:12:00+02:00	chore(core): remove the legacy xml feed
+
+0	81	internal/legacy/xmlfeed.go
+commit	080c7c6de5488b84704c437729f6f2a56f79e44e	Alice	alice@example.com	2026-07-21T15:04:55+02:00	chore(queue): batch acknowledgements
+
+3	3	internal/queue/queue_test.go
+42	28	internal/queue/worker.go
+commit	92184d5f30b8f3d03341b106779c688ec609a649	Carol	carol@example.com	2026-07-21T09:05:49+00:00	perf(infra): helm values per environment
+
+90	3	.github/workflows/ci.yml
+commit	07bd2a9ba2cfe0f1e49fa4a96db9b0e72ac068b3	Alice	alice@example.com	2026-07-20T15:10:54+02:00	fix(store): pool connections
+
+7	0	internal/store/db.go
+27	15	internal/store/migrations.go
+commit	a934012494978425e2b0342d9fa074a48c0ba4da	Bob	bob@example.com	2026-07-20T00:53:31-05:00	refactor(core): configurable listen address
+
+29	50	config/default.yaml
+commit	5ad437aeaac4ece4b7698b6300f18bacbf7f83c5	Carol	carol@example.com	2026-07-17T10:31:27+00:00	fix(store): close rows on early return
+
+7	3	internal/store/migrations.go
+commit	109afa490067bb0e14bf948076b3b1df2939ebc4	Alice	alice@example.com	2026-07-17T11:24:49+02:00	fix(api): handle an empty request body
+
+12	0	internal/api/handler.go
+1	19	internal/api/handler_test.go
+commit	c44458454f7fc66c12cff734f1bc1f3c8e778889	Alice	alice@example.com	2026-07-17T11:12:22+02:00	feat(notify): attach unsubscribe headers
+
+69	0	internal/notify/email.go
+commit	feb0b43bd1f3cf797f4bc06c8d741dcaf7d8dcde	Bob	bob@example.com	2026-07-15T16:11:55-05:00	refactor(web): dark theme
+
+7	9	web/src/app.ts
+25	18	web/src/components/Inbox.tsx
+commit	d8c3f385bdf4db93107d88937d46d61b34e74adf	Alice	alice@example.com	2026-07-14T10:01:58+02:00	perf(api): reject oversized payloads
+
+30	40	internal/api/router.go
+commit	33451dcf74a656b8895174b797fb429caa166d9f	Bob	bob@example.com	2026-07-10T10:03:53-05:00	test(web): inbox empty state
+
+83	0	web/index.html
+21	11	web/src/components/Settings.tsx
+commit	ed22439999781211965d75e107d61aefabc6c754	Dave	dave@example.com	2026-07-08T19:21:28+05:30	chore(billing): credit notes for refunds
+
+3	34	internal/billing/tax.go
+commit	c62dd7799b8b35c3da121d6681291caae52c36c5	Carol	carol@example.com	2026-07-08T09:56:06+00:00	fix(infra): cache go modules in ci
+
+14	0	.github/workflows/ci.yml
+commit	60918f33e53dd7fecc5db89d25f229c2a078aa44	Alice	alice@example.com	2026-07-07T16:57:40+02:00	feat(core): configurable listen address
+
+22	21	config/default.yaml
+81	0	internal/legacy/xmlfeed.go
+commit	2a19584335ca28fb42f92833e70d32aad145786e	Carol	carol@example.com	2026-07-07T11:54:11+00:00	refactor(infra): parallel test job
+
+8	4	deploy/helm/values.yaml
+commit	b8bc43003bf5dd485cb43e1585ac068054dcafe9	Dave	dave@example.com	2026-07-06T15:07:41+05:30	feat(billing): monthly invoice run
+
+10	14	internal/billing/currency.go
+commit	691e5dbd255a3b6146629dae59dc726b5950bd34	Bob	bob@example.com	2026-07-03T11:14:53-05:00	feat(docs): runbook for stuck queues
+
+22	21	docs/api.md
+commit	38b1652d71209d9b84b95615a44b9d44d5138d1c	Alice	alice@example.com	2026-07-03T16:30:01+02:00	feat(notify): trim long sms bodies
+
+178	0	internal/notify/push.go
+commit	5911c5d0bf36f2fd19a27fd6a03261d88ba99588	Alice	alice@example.com	2026-07-02T17:59:30+02:00	chore(core): bump go version
+
+11	6	cmd/relay/main.go
+commit	40465d8de32f8f0787bece7dce580ee5f4050244	Alice	alice@example.com	2026-07-02T10:56:41+02:00	test(core): graceful shutdown
+
+10	4	config/default.yaml
+commit	c02564fdc5bd0f7d7ab2ed3ae173ba08b929bf8b	Alice	alice@example.com	2026-07-01T14:30:17+02:00	fix(queue): drain workers on shutdown
+
+12	3	internal/queue/queue.go
+5	2	internal/queue/retry.go
+commit	0c6aa30d49de2d4365d748057880f32d1accb72b	Alice	alice@example.com	2026-07-01T12:47:57+02:00	feat(auth): expire idle sessions
+
+187	0	internal/auth/session.go
+commit	32243cab737a9bcd2f2c38e3a77c11e63a8eb526	Bob	bob@example.com	2026-06-29T15:47:52-05:00	perf(web): timeline filters
+
+12	43	web/src/app.ts
+38	3	web/src/components/Inbox.tsx
+commit	9af68c25048527b8760c0516bb14269ad3206e09	Dave	dave@example.com	2026-06-26T17:55:59+05:30	feat(store): pool connections
+
+9	27	internal/store/db.go
+28	0	internal/store/migrations.go
+commit	75ea7ce0bf8d44cb77fff81d51a0d5a0b3dfefc4	Carol	carol@example.com	2026-06-26T08:42:10+00:00	fix(queue): drain workers on shutdown
+
+38	2	internal/queue/queue_test.go
+18	12	internal/queue/worker.go
+commit	c191321e45294acf4db9f7ea890b4a1f460bd04a	Bob	bob@example.com	2026-06-25T21:18:17-05:00	refactor(web): keyboard shortcuts in the inbox
+
+35	4	web/src/components/Settings.tsx
+101	0	web/src/components/Timeline.tsx
+35	4	web/src/styles.css
+commit	df489ea2acebeff30dadffaff611ac2121ba36a7	Alice	alice@example.com	2026-06-25T14:54:18+02:00	chore(store): retry serialization failures
+
+13	4	README.md
+8	3	internal/store/db.go
+commit	221b154b26f2eca1bdb0a980e4fb37afea00c1e9	Alice	alice@example.com	2026-06-24T16:16:50+02:00	fix(queue): back off retries exponentially
+
+22	10	internal/queue/retry.go
+5	8	internal/queue/worker.go
+commit	57783371ec57d4e2a24af3843e634c2f15c547cd	Bob	bob@example.com	2026-06-19T22:12:52-05:00	fix(web): settings form validation
+
+11	13	web/src/api.ts
+19	1	web/src/styles.css
+commit	90b1f24cf99808e1fd2f66dda9270b6ac58f3487	Alice	alice@example.com	2026-06-19T09:48:51+02:00	test(store): close rows on early return
+
+30	45	internal/store/cache.go
+11	1	internal/store/db.go
+commit	2b60053dd9538b3de4b5f054cc410b595e100826	Bob	bob@example.com	2026-06-18T16:21:49-05:00	perf(web): loading skeletons
+
+11	6	web/src/app.ts
+6	18	web/src/components/Inbox.tsx
+8	6	web/src/components/Settings.tsx
+commit	314f74bb16b576ca63af3997e34362445b806b2e	Carol	carol@example.com	2026-06-18T08:01:51+00:00	feat(core): bump go version
+
+63	0	cmd/relay/main.go
+191	0	config/default.yaml
+commit	3c74073f9d958909bbe78c4bcb5b98f3ebffb7c1	Alice	alice@example.com	2026-06-17T15:44:08+02:00	feat(docs): document the send api
+
+5	48	docs/api.md
+commit	dbb3031477f13c4f2847f568e59228f058912ba4	Alice	alice@example.com	2026-06-16T15:44:28+02:00	fix(docs): document the send api
+
+89	15	README.md
+13	8	docs/api.md
+commit	c110ea77364b98de71472fe6767efb198b1c2dc4	Bob	bob@example.com	2026-06-15T13:15:41-05:00	chore(web): virtualize the message list
+
+6	22	web/src/app.ts
+6	15	web/src/components/Inbox.tsx
+1	9	web/src/styles.css
+commit	0a13b8b2186b764cb5b3d76db075f2e8aab26712	Dave	dave@example.com	2026-06-15T20:42:33+05:30	fix(billing): apply regional tax rules
+
+14	5	internal/billing/billing_test.go
+13	15	internal/billing/currency.go
+commit	0c54cde5e7dd2eb48d872f64a5a4866b9c867253	Dave	dave@example.com	2026-06-15T15:55:46+05:30	fix(billing): apply regional tax rules
+
+14	8	internal/billing/invoice.go
+commit	8b25b38a6d0a7855c440521920b88b1654985096	Alice	alice@example.com	2026-06-12T11:07:29+02:00	refactor(store): pool connections
+
+5	5	internal/store/migrations.go
+commit	b43d7547315a4344038ddd8b03b7c89756649f82	Alice	alice@example.com	2026-06-12T10:04:05+02:00	test(core): structured logging
+
+14	2	cmd/relay/flags.go
+commit	b59c3893e2f146eba3acfc9ef4a624e7388e4a55	Bob	bob@example.com	2026-06-11T16:35:28-05:00	feat(web): virtualize the message list
+
+196	0	web/src/api.ts
+94	0	web/src/app.ts
+commit	b76fefd870b7f38248076fa88267b100c7f45887	Carol	carol@example.com	2026-06-11T13:23:35+00:00	fix(infra): pin the base image
+
+23	17	Dockerfile
+22	18	README.md
+commit	ce4b0a520ddaebd86f93964ea1eb6f800fd1d188	Carol	carol@example.com	2026-06-09T15:25:02+00:00	fix(infra): seed script for local data
+
+8	0	deploy/helm/values.yaml
+commit	87b6b344dce52848c50b4b0d1aca1b3b2ada7c89	Carol	carol@example.com	2026-06-08T11:07:27+00:00	fix(infra): resource limits
+
+13	3	deploy/helm/values.yaml
+49	3	scripts/seed.sh
+commit	20d5da1c6122010e515824ebc8e211c257edef1a	Dave	dave@example.com	2026-06-08T13:42:12+05:30	refactor(billing): credit notes for refunds
+
+186	0	internal/billing/billing_test.go
+51	1	internal/billing/tax.go
+commit	e9b7d0554b9184c86866b7e896fbdd4f2c6f7e80	Bob	bob@example.com	2026-06-05T20:45:00-05:00	feat(web): loading skeletons
+
+59	0	web/src/components/Settings.tsx
+commit	2a106e1bfd6ee53823e44ccb058e6ff7848903da	Bob	bob@example.com	2026-06-05T19:51:03-05:00	feat(web): bump frontend dependencies
+
+57	33	web/src/components/Inbox.tsx
+32	3	web/src/styles.css
+commit	7e3a2a4818c950ad8429c7d47467c180084fac30	Dave	dave@example.com	2026-06-05T17:37:29+05:30	perf(billing): monthly invoice run
+
+11	14	internal/billing/invoice.go
+5	12	internal/billing/tax.go
+commit	2e03ba82083f957ac6563341dc38384e4e57f826	Alice	alice@example.com	2026-06-04T18:36:30+02:00	feat(queue): expose queue depth
+
+190	0	internal/queue/queue.go
+14	27	internal/queue/worker.go
+commit	9a86e2a97fa47ee29229d5d2201864f895aac6bd	Carol	carol@example.com	2026-06-04T10:44:48+00:00	test(store): add the delivery table migration
+
+60	10	internal/store/db.go
+commit	5ed45321feaaecfecbc34cb9a89f84a464e90651	Alice	alice@example.com	2026-06-03T16:10:54+02:00	test(queue): batch acknowledgements
+
+2	38	internal/queue/queue_test.go
+7	7	internal/queue/worker.go
+commit	9a06e291876616e7ff87821b6770fc58ce5da69b	Carol	carol@example.com	2026-06-03T10:02:13+00:00	chore(api): validate channel names
+
+5	13	internal/api/handler_test.go
+56	13	internal/api/router.go
+commit	828ce7ef295ab4cf511610389b4356063e27ae09	Bob	bob@example.com	2026-06-02T23:03:21-05:00	fix(web): virtualize the message list
+
+7	28	web/src/components/Inbox.tsx
+commit	e6f18e4815b21428e865c884937a6f372af7fa15	Alice	alice@example.com	2026-06-02T18:19:49+02:00	fix(api): handle an empty request body
+
+14	14	internal/api/handler.go
+4	14	internal/api/handler_test.go
+5	16	internal/api/middleware.go
+commit	369e4b93f164486e6e590be7dd69898d0f47f98f	Alice	alice@example.com	2026-06-02T17:09:43+02:00	refactor(store): add the delivery table migration
+
+51	8	internal/store/cache.go
+26	0	internal/store/db.go
+commit	16ffb473183dfe457ccbebba7768e09eedf7c8c9	Bob	bob@example.com	2026-06-01T16:22:37-05:00	fix(queue): jitter the retry delay
+
+1	26	internal/queue/queue_test.go
+1	2	internal/queue/retry.go
+18	1	internal/queue/worker.go
+commit	29d514371c9b24d254227c271e3f3238a281a229	Carol	carol@example.com	2026-06-01T09:55:49+00:00	refactor(store): cache templates for a minute
+
+39	5	internal/store/db.go
+82	39	internal/store/store_test.go
+commit	51d97dc00c742c59fc8c2bc81048ab216cbcfd21	Carol	carol@example.com	2026-05-28T09:34:00+00:00	feat(infra): readiness probe
+
+151	0	scripts/seed.sh
+commit	a570b154e5225268f6a7e75657976245171329ff	Bob	bob@example.com	2026-05-27T14:43:33-05:00	perf(auth): expire idle sessions
+
+5	9	internal/auth/token.go
+commit	adb5db30328cedc15905732e21746c4fa276a844	Carol	carol@example.com	2026-05-27T14:10:18+00:00	feat(infra): helm values per environment
+
+152	0	Dockerfile
+commit	88401381f9a37c170c69ad553c3506e348798ed2	Carol	carol@example.com	2026-05-27T08:42:12+00:00	chore(store): pool connections
+
+14	13	internal/store/store_test.go
+commit	589021fe5857a61d1a2ab7fae489eab063935a73	Carol	carol@example.com	2026-05-26T14:09:10+00:00	feat(auth): expire idle sessions
+
+86	0	internal/auth/token.go
+commit	761c47f2a021ab462c4919bde31141d4fc0e7b81	Carol	carol@example.com	2026-05-26T09:00:13+00:00	chore(infra): helm values per environment
+
+13	0	.github/workflows/ci.yml
+commit	07f46167fad9e956495adbfdef3da4b50db986a5	Alice	alice@example.com	2026-05-26T10:30:33+02:00	fix(queue): back off retries exponentially
+
+11	36	internal/queue/retry.go
+commit	fe13b387824dab8f7743dcae497e894006d8e443	Bob	bob@example.com	2026-05-25T16:24:37-05:00	fix(api): handle an empty request body
+
+9	3	internal/api/handler.go
+43	0	internal/api/middleware.go
+commit	eadf0290a6c6a50144f1bb390a5b83fd8e114232	Alice	alice@example.com	2026-05-22T15:36:09+02:00	chore(docs): document the send api
+
+46	2	docs/api.md
+commit	9cef2fc270fc74a2ffbf1b08b5cfa34032cbbe65	Alice	alice@example.com	2026-05-22T10:07:09+02:00	chore(queue): fix a double ack on timeout
+
+14	13	internal/queue/retry.go
+3	4	internal/queue/worker.go
+commit	bcc14e0e57f24ab76cda472ddcab0c2b8c9279b8	Bob	bob@example.com	2026-05-21T15:00:14-05:00	feat(web): keyboard shortcuts in the inbox
+
+150	0	web/src/components/Inbox.tsx
+94	0	web/src/styles.css
+commit	e7d9406f8bbc653cc4ca1e1174f06b3c394144be	Bob	bob@example.com	2026-05-21T10:07:04-05:00	fix(web): timeline filters
+
+8	5	web/src/components/Inbox.tsx
+commit	505baa880f03536cd64db847cd0342e10ca5ed7c	Carol	carol@example.com	2026-05-20T15:00:08+00:00	feat(queue): dead-letter after five attempts
+
+177	0	internal/queue/worker.go
+commit	1c2b012f7bd8089a4a4a42e2e9e99d1a453d60e0	Alice	alice@example.com	2026-05-20T12:57:33+02:00	feat(api): add request ids to error responses
+
+63	0	internal/api/errors.go
+commit	353f6dc7f7023e408734045a50a01473868aca1a	Carol	carol@example.com	2026-05-15T15:33:45+00:00	fix(store): cache templates for a minute
+
+1	5	internal/store/db.go
+commit	4985ed11b2e26930f688d86f2d84ded7b3694fad	Carol	carol@example.com	2026-05-15T13:53:21+00:00	chore(infra): pin the base image
+
+105	0	.github/workflows/ci.yml
+108	0	Makefile
+1	3	deploy/helm/values.yaml
+commit	9143814e3352c4233616732b3526e285daca08cb	Dave	dave@example.com	2026-05-15T16:11:34+05:30	fix(billing): fix tax on discounted lines
+
+25	8	internal/billing/invoice.go
+51	4	internal/billing/tax.go
+commit	ee0c992cf611eb08f0d2d74cf42e3883b8a8ffab	Alice	alice@example.com	2026-05-14T15:59:05+02:00	fix(api): stream delivery status
+
+5	5	internal/api/handler.go
+127	0	internal/api/router.go
+commit	3ef3245929dc7b316576d29e87abacc9a08dda5a	Carol	carol@example.com	2026-05-14T10:35:13+00:00	fix(store): index messages by recipient
+
+11	7	internal/store/db.go
+78	0	internal/store/migrations.go
+195	0	internal/store/store_test.go
+commit	5b51857d9c55fd52de24773dc99e9f3b70633172	Dave	dave@example.com	2026-05-12T13:26:13+05:30	fix(billing): monthly invoice run
+
+6	15	internal/billing/tax.go
+commit	cda25408436a95549f963aa56786c81d251d0121	Dave	dave@example.com	2026-05-11T18:43:21+05:30	feat(billing): monthly invoice run
+
+87	0	internal/billing/currency.go
+commit	b442597ac607519d67f92dec7f25026e1aabbb98	Alice	alice@example.com	2026-05-11T10:58:12+02:00	feat(core): structured logging
+
+43	0	go.mod
+commit	83665b4db41aece673a46654e1a1114568e3f109	Dave	dave@example.com	2026-05-11T13:33:48+05:30	feat(billing): convert currencies at booking time
+
+41	0	internal/billing/invoice.go
+42	0	internal/billing/tax.go
+commit	e49ffe51c2c73a769132209bf98036e842f4b71a	Alice	alice@example.com	2026-05-08T16:50:09+02:00	fix(queue): back off retries exponentially
+
+2	16	internal/queue/retry.go
+commit	3291b49a19a6203f1af76932e84b3809e6d3e060	Carol	carol@example.com	2026-05-08T13:06:06+00:00	fix(queue): jitter the retry delay
+
+2	13	internal/queue/retry.go
+commit	df624f0643cc4498ae177508357c9c067134f8c9	Alice	alice@example.com	2026-05-08T10:04:19+02:00	feat(queue): batch acknowledgements
+
+77	0	internal/queue/queue_test.go
+commit	ccad81dffda886092bc91cd0050bc0f848808f80	Carol	carol@example.com	2026-05-07T08:57:46+00:00	feat(infra): parallel test job
+
+156	0	deploy/helm/values.yaml
+commit	69c20906b8c18f52e308107e76be44a46afa22a2	Alice	alice@example.com	2026-05-07T10:57:35+02:00	feat(docs): runbook for stuck queues
+
+100	0	README.md
+111	0	docs/api.md
+commit	67c6f2644cbdc400d9f5c24e2295256cfc876ee0	Alice	alice@example.com	2026-05-06T14:53:56+02:00	feat(api): stream delivery status
+
+171	0	internal/api/handler.go
+commit	940f8ccd49b4285915b66696b3e07dee6e73bad6	Carol	carol@example.com	2026-05-05T09:46:25+00:00	feat(store): add the delivery table migration
+
+117	0	internal/store/cache.go
+180	0	internal/store/db.go
+commit	09326113d488ecd1bd003e86fa5f013619623eee	Alice	alice@example.com	2026-05-04T15:26:08+02:00	feat(core): configurable listen address
+
+149	0	cmd/relay/flags.go
+commit	2f272834e1ef5e3f44a6bbf709ba87aeae718755	Alice	alice@example.com	2026-05-04T14:48:51+02:00	feat(queue): drain workers on shutdown
+
+65	0	internal/queue/retry.go
+commit	139feb1cc0b1d792abee108b38602444d247c950	Alice	alice@example.com	2026-05-04T11:54:38+02:00	feat(api): return 422 for invalid recipients
+
+56	0	internal/api/handler_test.go
