@@ -1,0 +1,8 @@
+/bin/
+/dist/
+/gitpulse
+/gitpulse.exe
+*.test
+*.out
+coverage.*
+.DS_Store
