@@ -25,7 +25,7 @@ func TestBuildSummary(t *testing.T) {
 	if len(r.Largest) != 2 || r.Largest[0].Added+r.Largest[0].Deleted != 104 {
 		t.Errorf("largest: %+v", r.Largest)
 	}
-	if len(r.Recent) != 3 || r.Recent[0].Author != "b" || r.Recent[0].Hash != "abcdef01" {
+	if len(r.Recent) != 3 || r.Recent[0].Author != "b" || r.Recent[0].Hash != "abcdef01" || r.Recent[0].Paths[0] != "api/handler.go" {
 		t.Errorf("recent: %+v", r.Recent)
 	}
 	if len(r.LiveFiles()) != 3 || r.AuthorName("carol@example.com") != "c" || r.AuthorName("x@example.com") != "x@example.com" {

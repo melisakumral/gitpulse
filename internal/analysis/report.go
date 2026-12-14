@@ -43,6 +43,7 @@ type Change struct {
 	Files   int       `json:"files"`
 	Added   int       `json:"added"`
 	Deleted int       `json:"deleted"`
+	Paths   []string  `json:"paths"` // files touched, at most maxPaths
 }
 
 // Report is the full analysis of a history.
@@ -182,7 +183,7 @@ func change(c gitlog.Commit, names map[string]string) Change {
 	}
 	return Change{
 		Hash: c.Short(), Author: name, Email: c.Email, When: c.When, Subject: c.Subject,
-		Files: len(c.Files), Added: c.Added(), Deleted: c.Deleted(),
+		Files: len(c.Files), Added: c.Added(), Deleted: c.Deleted(), Paths: paths(c),
 	}
 }
 
@@ -193,4 +194,18 @@ func median(xs []int) int {
 	s := append([]int(nil), xs...)
 	sort.Ints(s)
 	return s[len(s)/2]
+}
+
+// maxPaths bounds the file list kept on a summarised commit.
+const maxPaths = 24
+
+func paths(c gitlog.Commit) []string {
+	out := make([]string, 0, min(len(c.Files), maxPaths))
+	for _, f := range c.Files {
+		if len(out) == maxPaths {
+			break
+		}
+		out = append(out, f.Path)
+	}
+	return out
 }
