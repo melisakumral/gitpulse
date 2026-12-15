@@ -449,7 +449,7 @@
     empty.hidden = live.length > 0;
     if (!live.length) empty.innerHTML = emptyHTML(q ? "No file matches “" + ui.filter + "”." : "No files in this history yet.");
     $$("#hot-table tbody tr").forEach((tr) => tr.addEventListener("click", () => openFile(tr.dataset.path)));
-    $("#largest").innerHTML = r.largest.map((c) => "<li>" + avatar(c.email) + '<div style="min-width:0"><div class="subj">' + esc(c.subject) + '</div><div class="meta mono">' + esc(c.hash) + " &middot; " + esc(c.author) + " &middot; " + day(c.when) + " &middot; " + c.files + ' files</div></div><span class="delta"><span class="a">+' + num(c.added) + '</span> <span class="d">-' + num(c.deleted) + "</span></span></li>").join("") || emptyHTML("No commits yet.");
+    $("#largest").innerHTML = r.largest.map((c) => "<li>" + avatar(c.email) + '<div style="min-width:0"><div class="subj">' + esc(c.subject) + '</div><div class="meta mono">' + esc(c.hash) + " &middot; " + esc(c.author) + " &middot; " + day(c.when) + '</div></div><span class="delta"><span class="a">+' + num(c.added) + '</span> <span class="d">-' + num(c.deleted) + "</span></span></li>").join("") || emptyHTML("No commits yet.");
   }
 
   function renderOwnership() {
@@ -462,7 +462,7 @@
     r.authors.forEach((a, i) => {
       const len = (a.commits / total) * C;
       const inBus = r.busFactor.authors.includes(a.email);
-      arcs += '<circle class="arc" r="' + (inBus ? R : R - 2) + '" cx="125" cy="125" stroke="' + authorColor(a.email) + '" stroke-width="' + (inBus ? 18 : 10) + '" stroke-dasharray="' + Math.max(0, len - 4).toFixed(1) + " " + C.toFixed(1) + '" stroke-dashoffset="' + (-off).toFixed(1) + '" transform="rotate(-90 125 125)" style="--len:' + C.toFixed(0) + ";animation-delay:" + i * 120 + 'ms"><title>' + esc(a.name) + " " + pct(a.share) + "</title></circle>";
+      arcs += '<circle class="arc" r="' + (inBus ? R : R - 2) + '" cx="125" cy="125" stroke="' + authorColor(a.email) + '" stroke-width="' + (inBus ? 18 : 10) + '" stroke-dasharray="' + Math.max(0, len - 4).toFixed(1) + " " + C.toFixed(1) + '" transform="rotate(' + (-90 + (off / C) * 360).toFixed(2) + ' 125 125)" style="animation-delay:' + i * 120 + 'ms"><title>' + esc(a.name) + " " + pct(a.share) + "</title></circle>";
       off += len;
     });
     const names = r.busFactor.authors.map(authorName);
@@ -476,7 +476,7 @@
     $("#authors").innerHTML = r.authors.map((a, i) => {
       const gone = a.idleDays >= state.inactiveDays;
       const inBus = r.busFactor.authors.includes(a.email);
-      return '<div class="author">' + avatar(a.email, "lg") + "<div><h3>" + esc(a.name || a.email) + (gone ? '<span class="badge gone">inactive ' + a.idleDays + "d</span>" : "") + (inBus ? '<span class="badge bus">key person</span>' : "") + '</h3><div class="meta">' + esc(a.email) + " &middot; last commit " + day(a.last) + "</div></div>" +
+      return '<div class="author">' + avatar(a.email, "lg") + "<div><h3>" + esc(a.name || a.email) + (gone ? '<span class="badge gone">inactive ' + a.idleDays + "d</span>" : "") + (inBus ? '<span class="badge bus">key person</span>' : "") + '</h3><div class="meta">' + esc(a.email) + " &middot; " + day(a.last) + "</div></div>" +
         '<div class="stats"><div><b>' + a.commits + "</b>commits</div><div><b>" + a.owned + "</b>files owned</div><div><b>" + a.solo + "</b>single-owner</div></div>" +
         '<div class="sharebar"><i style="width:' + (a.share / maxShare) * 100 + "%;background:" + authorColor(a.email) + ";animation-delay:" + i * 80 + 'ms"></i></div></div>';
     }).join("") || emptyHTML("No authors yet.");
