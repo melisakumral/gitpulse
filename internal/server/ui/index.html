@@ -80,7 +80,7 @@
       </header>
       <div class="kpis" id="kpis"></div>
       <div class="grid-2">
-        <article class="card">
+        <article class="card fill">
           <header class="card-head"><h2>Weekly pulse</h2><span class="hint">commits per week, lines changed as the faint band</span></header>
           <div class="chart" id="ov-pulse"></div>
         </article>
@@ -129,9 +129,7 @@
           <div class="legend" id="tm-legend"></div>
           <div class="tm-hover mono" id="tm-hover">Hover a box to see the file; click it for details.</div>
         </div>
-      </article>
-      <article class="card strip-card">
-        <header class="card-head"><h2>Commit stream</h2><span class="hint">newest first; hover a commit to light up the files it touched</span></header>
+        <div class="strip-head"><span class="strip-title">Commit stream</span><span class="hint">newest first; hover a commit to light up the files it touched</span></div>
         <div class="strip" id="strip"><div class="strip-track" id="strip-track"></div></div>
       </article>
     </section>
