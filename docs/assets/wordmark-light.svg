@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="360" height="88" viewBox="0 0 360 88" role="img" aria-label="gitpulse">
+  <g transform="translate(10 12)">
+    <rect x="0" y="0" width="26" height="36" rx="5" fill="#148a78"/>
+    <rect x="30" y="0" width="30" height="17" rx="5" fill="#22b89c"/>
+    <rect x="30" y="21" width="13" height="15" rx="4" fill="#ff6b5e"/>
+    <rect x="47" y="21" width="13" height="15" rx="4" fill="#148a78"/>
+    <path d="M0 56h15l5-9 7 16 7-21 5 14h21" fill="none" stroke="#18201d" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+  <text x="88" y="60" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="44" font-weight="600" letter-spacing="-1" fill="#18201d">git<tspan fill="#0f8a74" font-weight="700">pulse</tspan></text>
+</svg>
