@@ -7,7 +7,7 @@ COPY internal ./internal
 ARG VERSION=dev
 RUN CGO_ENABLED=0 go build -trimpath -ldflags "-s -w -X main.version=${VERSION}" -o /out/gitpulse ./cmd/gitpulse
 
-FROM alpine:3.21
+FROM alpine:3.25
 # git is needed to read a mounted repository; saved logs work without it.
 RUN apk add --no-cache git && adduser -D -H -u 10001 gitpulse \
  && git config --system --add safe.directory '*'
