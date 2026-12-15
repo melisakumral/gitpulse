@@ -92,7 +92,7 @@ func TestSavedLogFilters(t *testing.T) {
 		}
 		return v.Summary.Commits
 	}
-	if a, s, f := count(all), count(some), count(few); !(s > 0 && s < a) || f != 10 {
+	if a, s, f := count(all), count(some), count(few); s <= 0 || s >= a || f != 10 {
 		t.Errorf("all %d, october %d, max 10 -> %d", a, s, f)
 	}
 }
@@ -141,7 +141,9 @@ func TestServeDemo(t *testing.T) {
 
 	var out bytes.Buffer
 	done := make(chan int, 1)
-	go func() { done <- run([]string{"serve", "-demo", "-addr", "127.0.0.1:0", "-log-level", "error"}, &out, io.Discard) }()
+	go func() {
+		done <- run([]string{"serve", "-demo", "-addr", "127.0.0.1:0", "-log-level", "error"}, &out, io.Discard)
+	}()
 	var addr string
 	select {
 	case addr = <-addrc:
