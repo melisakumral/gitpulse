@@ -19,14 +19,13 @@ func init() {
 
 func runOwners(args []string, stdout, stderr io.Writer) error {
 	return runReport("owners", args, stdout, stderr, func(fs flagSet) func(analysis.Report) error {
-		min := fs.Int("min-bus-factor", 0, "exit with status 3 when the bus factor is below this")
+		minBus := fs.Int("min-bus-factor", 0, "exit with status 3 when the bus factor is below this")
 		return func(r analysis.Report) error {
-			if *min > 0 && r.BusFactor.Value < *min {
-				_, _ = fmt.Fprintf(stderr, "gitpulse owners: bus factor %d is below %d\n", r.BusFactor.Value, *min)
+			if *minBus > 0 && r.BusFactor.Value < *minBus {
+				_, _ = fmt.Fprintf(stderr, "gitpulse owners: bus factor %d is below %d\n", r.BusFactor.Value, *minBus)
 				return exitError{code: 3}
 			}
 			return nil
 		}
 	}, report.Owners)
 }
-
