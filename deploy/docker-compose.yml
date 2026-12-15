@@ -1,0 +1,19 @@
+# Local demo: the dashboard is published on the host loopback only.
+#   GITPULSE_TOKEN=change-me docker compose -f deploy/docker-compose.yml up --build
+# then open http://127.0.0.1:7979/?token=change-me
+#
+# To inspect a real repository instead of the demo history, mount it and
+# change the command, for example:
+#   volumes: ["/path/to/repo:/repo:ro"]
+#   command: ["serve", "-repo", "/repo", "-addr", "0.0.0.0:7979", "-allow-remote"]
+services:
+  gitpulse:
+    build:
+      context: ..
+    environment:
+      GITPULSE_TOKEN: ${GITPULSE_TOKEN:?set GITPULSE_TOKEN}
+    command: ["serve", "-demo", "-addr", "0.0.0.0:7979", "-allow-remote"]
+    ports:
+      - "127.0.0.1:7979:7979"
+    read_only: true
+    restart: unless-stopped
