@@ -1,0 +1,297 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="dark light">
+  <title>gitpulse</title>
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<div class="app">
+  <aside class="sidebar" aria-label="Main navigation">
+    <a class="brand" href="#/overview" aria-label="gitpulse overview">
+      <svg class="brand-mark" viewBox="0 0 40 40" aria-hidden="true">
+        <rect x="2" y="2" width="16" height="22" rx="3" class="bm-a"/>
+        <rect x="21" y="2" width="17" height="11" rx="3" class="bm-b"/>
+        <rect x="21" y="16" width="8" height="8" rx="2" class="bm-c"/>
+        <rect x="31" y="16" width="7" height="8" rx="2" class="bm-a"/>
+        <path d="M2 33h9l3-5 4 9 4-12 3 8h13" class="bm-pulse"/>
+      </svg>
+      <span class="brand-word">git<b>pulse</b></span>
+    </a>
+
+    <nav class="nav">
+      <a href="#/overview" data-route="overview">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 12h4l2.5-6 4 12 2.5-6H21"/></svg>
+        <span>Overview</span>
+      </a>
+      <a href="#/treemap" data-route="treemap">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="10" height="11" rx="1.5"/><rect x="15" y="3" width="6" height="6" rx="1.5"/><rect x="15" y="11" width="6" height="10" rx="1.5"/><rect x="3" y="16" width="10" height="5" rx="1.5"/></svg>
+        <span>Treemap</span>
+      </a>
+      <a href="#/hotspots" data-route="hotspots">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3c1 3.5 5 5.5 5 10a5 5 0 0 1-10 0c0-2 1-3.5 2-4.5.3 1.8 1.2 2.8 2.3 3.2C10.8 9 11 6 12 3z"/></svg>
+        <span>Hotspots</span>
+      </a>
+      <a href="#/ownership" data-route="ownership">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="9" cy="8" r="3.2"/><path d="M3 20c.6-3.6 3-5.5 6-5.5s5.4 1.9 6 5.5"/><circle cx="17" cy="9" r="2.4"/><path d="M16 14.6c2.6.1 4.4 1.8 5 4.6"/></svg>
+        <span>Ownership</span>
+      </a>
+      <a href="#/timeline" data-route="timeline">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4"/><path d="M7 14h2M11 14h2M15 14h2M7 17h2M11 17h2"/></svg>
+        <span>Timeline</span>
+      </a>
+      <a href="#/about" data-route="about">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 11v6M12 7.5v.01"/></svg>
+        <span>About</span>
+      </a>
+    </nav>
+
+    <div class="side-foot">
+      <div class="source" id="source">
+        <span class="source-label">Source</span>
+        <span class="source-value mono" id="source-value">-</span>
+      </div>
+      <div class="live" id="live" data-state="connecting">
+        <span class="live-dot" aria-hidden="true"></span>
+        <span id="live-text">connecting</span>
+      </div>
+      <button class="theme-toggle" id="theme-toggle" type="button" aria-label="Switch colour theme">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z"/></svg>
+        <span>Theme</span>
+      </button>
+    </div>
+  </aside>
+
+  <main class="main" id="main">
+    <div class="banner" id="banner" hidden></div>
+
+    <!-- Overview -->
+    <section class="page" data-page="overview" aria-labelledby="h-overview">
+      <header class="page-head">
+        <div>
+          <p class="eyebrow">Repository check-up</p>
+          <h1 id="h-overview">Overview</h1>
+          <p class="lede" id="ov-lede">Reading the history...</p>
+        </div>
+        <div class="head-meta" id="ov-period"></div>
+      </header>
+      <div class="kpis" id="kpis"></div>
+      <div class="grid-2">
+        <article class="card">
+          <header class="card-head"><h2>Weekly pulse</h2><span class="hint">commits per week, lines changed as the faint band</span></header>
+          <div class="chart" id="ov-pulse"></div>
+        </article>
+        <article class="card">
+          <header class="card-head"><h2>Health signals</h2><span class="hint">what stands out</span></header>
+          <ul class="signals" id="ov-signals"></ul>
+        </article>
+      </div>
+      <div class="grid-2 grid-2-wide">
+        <article class="card">
+          <header class="card-head"><h2>Hottest files</h2><a class="more" href="#/hotspots">All hotspots</a></header>
+          <ol class="mini-hot" id="ov-hot"></ol>
+        </article>
+        <article class="card">
+          <header class="card-head"><h2>Map preview</h2><a class="more" href="#/treemap">Open treemap</a></header>
+          <div class="mini-map" id="ov-map"></div>
+        </article>
+      </div>
+    </section>
+
+    <!-- Treemap -->
+    <section class="page" data-page="treemap" aria-labelledby="h-treemap" hidden>
+      <header class="page-head">
+        <div>
+          <p class="eyebrow">File map</p>
+          <h1 id="h-treemap">Treemap</h1>
+          <p class="lede">Every file is a box sized by the lines changed in it. Colour shows how often it changes; coral boxes are hotspots.</p>
+        </div>
+        <div class="controls">
+          <div class="seg" role="group" aria-label="Box size">
+            <span class="seg-label">Size</span>
+            <button type="button" data-size="size" aria-pressed="true">Lines</button>
+            <button type="button" data-size="changes" aria-pressed="false">Commits</button>
+          </div>
+          <div class="seg" role="group" aria-label="Box colour">
+            <span class="seg-label">Colour</span>
+            <button type="button" data-color="heat" aria-pressed="true">Change rate</button>
+            <button type="button" data-color="owner" aria-pressed="false">Owner</button>
+          </div>
+        </div>
+      </header>
+      <article class="card map-card">
+        <div class="crumbs" id="tm-crumbs"></div>
+        <div class="treemap" id="treemap" role="img" aria-label="Treemap of files"></div>
+        <div class="map-foot">
+          <div class="legend" id="tm-legend"></div>
+          <div class="tm-hover mono" id="tm-hover">Hover a box to see the file; click it for details.</div>
+        </div>
+      </article>
+      <article class="card strip-card">
+        <header class="card-head"><h2>Commit stream</h2><span class="hint">newest first; hover a commit to light up the files it touched</span></header>
+        <div class="strip" id="strip"><div class="strip-track" id="strip-track"></div></div>
+      </article>
+    </section>
+
+    <!-- Hotspots -->
+    <section class="page" data-page="hotspots" aria-labelledby="h-hotspots" hidden>
+      <header class="page-head">
+        <div>
+          <p class="eyebrow">Change frequency</p>
+          <h1 id="h-hotspots">Hotspots</h1>
+          <p class="lede">Files ranked by commits times the log of lines changed. Code that keeps changing is where defects tend to live.</p>
+        </div>
+        <label class="search">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="6.5"/><path d="m16 16 4.5 4.5"/></svg>
+          <input id="hot-filter" type="search" placeholder="Filter by path" aria-label="Filter files by path">
+        </label>
+      </header>
+      <div class="grid-2 grid-2-main">
+        <article class="card">
+          <table class="table" id="hot-table">
+            <thead><tr><th class="num">#</th><th>File</th><th class="num">Commits</th><th>Churn</th><th>Heat</th><th>Owner</th><th class="num">Last change</th></tr></thead>
+            <tbody></tbody>
+          </table>
+          <div class="empty" id="hot-empty" hidden></div>
+        </article>
+        <article class="card">
+          <header class="card-head"><h2>Largest commits</h2><span class="hint">by lines changed</span></header>
+          <ol class="largest" id="largest"></ol>
+        </article>
+      </div>
+    </section>
+
+    <!-- Ownership -->
+    <section class="page" data-page="ownership" aria-labelledby="h-ownership" hidden>
+      <header class="page-head">
+        <div>
+          <p class="eyebrow">Knowledge spread</p>
+          <h1 id="h-ownership">Ownership</h1>
+          <p class="lede">Who knows which code. The bus factor is how many people could leave before more than half of the files have nobody who knows them.</p>
+        </div>
+      </header>
+      <div class="grid-2 grid-2-bus">
+        <article class="card bus-card">
+          <div class="bus" id="bus"></div>
+        </article>
+        <article class="card">
+          <header class="card-head"><h2>Authors</h2><span class="hint" id="auth-hint"></span></header>
+          <div class="authors" id="authors"></div>
+        </article>
+      </div>
+      <div class="grid-2">
+        <article class="card">
+          <header class="card-head"><h2>Directory ownership</h2><span class="hint">share of commits per top-level directory</span></header>
+          <div class="matrix" id="matrix"></div>
+        </article>
+        <article class="card">
+          <header class="card-head"><h2>Single-owner files</h2><span class="hint" id="solo-hint"></span></header>
+          <ul class="solo" id="solo"></ul>
+        </article>
+      </div>
+    </section>
+
+    <!-- Timeline -->
+    <section class="page" data-page="timeline" aria-labelledby="h-timeline" hidden>
+      <header class="page-head">
+        <div>
+          <p class="eyebrow">Team rhythm</p>
+          <h1 id="h-timeline">Timeline</h1>
+          <p class="lede">When the work happens. Days and hours are in each author's own time zone.</p>
+        </div>
+      </header>
+      <article class="card">
+        <header class="card-head"><h2>Commits per week</h2><span class="hint" id="weeks-hint"></span></header>
+        <div class="chart" id="weeks"></div>
+      </article>
+      <div class="grid-2 grid-2-wide">
+        <article class="card">
+          <header class="card-head"><h2>Commit hours</h2><span class="hint">weekday by hour</span></header>
+          <div class="punch" id="punch"></div>
+        </article>
+        <article class="card">
+          <header class="card-head"><h2>Working days</h2></header>
+          <div class="days" id="weekdays"></div>
+        </article>
+      </div>
+      <div class="grid-2">
+        <article class="card">
+          <header class="card-head"><h2>File age</h2><span class="hint">since first and last change</span></header>
+          <div class="ages" id="ages"></div>
+        </article>
+        <article class="card">
+          <header class="card-head"><h2>Recent commits</h2></header>
+          <ol class="recent" id="recent"></ol>
+        </article>
+      </div>
+    </section>
+
+    <!-- About -->
+    <section class="page" data-page="about" aria-labelledby="h-about" hidden>
+      <header class="page-head">
+        <div>
+          <p class="eyebrow">How it works</p>
+          <h1 id="h-about">About gitpulse</h1>
+          <p class="lede">gitpulse reads <code>git log --numstat</code> and turns the history into a check-up. It never writes to the repository and the dashboard only listens on the loopback address.</p>
+        </div>
+      </header>
+      <div class="about-grid">
+        <article class="card defn">
+          <span class="defn-icon hot" aria-hidden="true"></span>
+          <h2>Hotspot score</h2>
+          <p>commits &times; ln(1 + lines changed). Heat is the score divided by the hottest file's score. From heat 0.5 a file counts as a hotspot.</p>
+        </article>
+        <article class="card defn">
+          <span class="defn-icon keep" aria-hidden="true"></span>
+          <h2>Keepers</h2>
+          <p>The authors of at least 25% of a file's commits, and always its top author. A file without any remaining keeper is orphaned.</p>
+        </article>
+        <article class="card defn">
+          <span class="defn-icon bus" aria-hidden="true"></span>
+          <h2>Bus factor</h2>
+          <p>Remove the author who keeps the most files, repeat, and count the removals until more than half of the live files are orphaned.</p>
+        </article>
+        <article class="card defn">
+          <span class="defn-icon solo" aria-hidden="true"></span>
+          <h2>Single-owner files</h2>
+          <p>Files whose top author made at least 80% of the commits. If that author has been quiet for 60 days the file is flagged.</p>
+        </article>
+        <article class="card defn">
+          <span class="defn-icon age" aria-hidden="true"></span>
+          <h2>Ages and renames</h2>
+          <p>Ages count from a file's first and last change. Renames are followed so a file keeps its history; a file whose last change removed every line counts as deleted.</p>
+        </article>
+        <article class="card defn">
+          <span class="defn-icon time" aria-hidden="true"></span>
+          <h2>Time zones</h2>
+          <p>Commit hours and weekdays use the offset recorded in each commit, so a night owl in one zone does not look like an early bird in another.</p>
+        </article>
+      </div>
+      <article class="card">
+        <header class="card-head"><h2>Command line</h2></header>
+        <pre class="code"><code>gitpulse scan .                       # summary, hotspots, authors, largest commits
+gitpulse hotspots -top 20 -format md  # ranked files as a Markdown table
+gitpulse owners -min-bus-factor 2     # exit 3 when the bus factor is below 2
+gitpulse serve -repo . -refresh 30s   # this dashboard, re-reading the repository
+gitpulse serve -demo                  # dashboard over the bundled demo history</code></pre>
+      </article>
+    </section>
+  </main>
+</div>
+
+<aside class="drawer" id="drawer" aria-hidden="true" aria-labelledby="dr-title">
+  <div class="drawer-panel" role="dialog" aria-modal="false">
+    <button class="drawer-close" id="drawer-close" type="button" aria-label="Close file details">&times;</button>
+    <p class="eyebrow">File</p>
+    <h2 class="mono" id="dr-title">-</h2>
+    <div id="dr-body"></div>
+  </div>
+</aside>
+
+<div class="tooltip" id="tooltip" role="tooltip" hidden></div>
+<script src="app.js"></script>
+</body>
+</html>
